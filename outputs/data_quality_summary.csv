@@ -1,0 +1,11 @@
+Column,Data_Type,Missing_Values,Missing_Percentage,Unique_Values
+Date,object,0,0.0,1442
+Time,object,0,0.0,1440
+Global_active_power,float64,25979,1.25,4186
+Global_reactive_power,float64,25979,1.25,532
+Voltage,float64,25979,1.25,2837
+Global_intensity,float64,25979,1.25,221
+Sub_metering_1,float64,25979,1.25,88
+Sub_metering_2,float64,25979,1.25,81
+Sub_metering_3,float64,25979,1.25,32
+DateTime,datetime64[ns],0,0.0,2075259
